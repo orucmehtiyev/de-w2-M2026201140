@@ -67,7 +67,7 @@ Dəqiqlik üzrə yoxlama metodikası: `amount` sütununda onluq hissənin uzunlu
 | Lənkəran | 337 318.45 |
 | Sumqayıt | 299 798.42 |
 
-**(b)** Müştərinin 1-ci və 2-ci sifarişi arasındakı günlərin medianası: **9 gün**.
+**(b)** Müştərinin 1-ci və 2-ci sifarişi arasındakı günlərin medianası: **9 gün** (bütün statuslar üzrə; dublikatlar silindikdən və tarixi qüvvədə olmayan sətirlər çıxarıldıqdan sonra; yalnız bir sifarişi olan müştərilər medianaya düşmür).
 
 **(c)** Ən gəlirli ay: **2026-06 — 118 427.42 AZN**. Ən gəlirli şəhər: **Bakı — 374 466.47 AZN**. Ən gəlirli ay–şəhər hüceyrəsi: **Bakı / 2026-08 — 33 919.09 AZN** (ay üzrə cəm ilə hüceyrə maksimumu fərqlidir, çünki ay cəmi 4 şəhərin cəmidir).
 
