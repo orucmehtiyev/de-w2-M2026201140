@@ -1,0 +1,148 @@
+whoami: oruc-mehtiyev\admin
+date:   2026-12-10 15:00
+ID:     M2026201140
+cmds:   C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe -m w2.step1_profile
+------------------------------------------------------------------------------
+$ C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe -m w2.step1_profile
+========================================================================
+TAPŞIRIQ 1 — TANIMA
+ID: M2026201140 | fayllar: orders_2026201140.csv, customers_2026201140.jsonl
+========================================================================
+
+--- orders: shape = (61507, 5) ---
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 61507 entries, 0 to 61506
+Data columns (total 5 columns):
+ #   Column       Non-Null Count  Dtype 
+---  ------       --------------  ----- 
+ 0   order_id     61507 non-null  int64 
+ 1   customer_id  61507 non-null  int64 
+ 2   order_date   61507 non-null  object
+ 3   status       61507 non-null  object
+ 4   amount       61322 non-null  string
+dtypes: int64(2), object(2), string(1)
+memory usage: 2.3+ MB
+
+isna().sum():
+order_id         0
+customer_id      0
+order_date       0
+status           0
+amount         185
+
+describe(include='all') (ilk 12 sütun):
+            order_id   customer_id  order_date     status amount
+count   61507.000000  61507.000000       61507      61507  61322
+unique           NaN           NaN         337          4  13627
+top              NaN           NaN  05.04.2026  Completed  19.54
+freq             NaN           NaN         224      15511     26
+mean    30576.291170   1086.289626         NaN        NaN    NaN
+std     17646.082443    626.572640         NaN        NaN    NaN
+min         1.000000      1.000000         NaN        NaN    NaN
+25%     15299.500000    542.500000         NaN        NaN    NaN
+50%     30584.000000   1088.000000         NaN        NaN    NaN
+75%     45856.500000   1627.000000         NaN        NaN    NaN
+max     61140.000000   2170.000000         NaN        NaN    NaN
+
+--- customers: shape = (2161, 4) ---
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 2161 entries, 0 to 2160
+Data columns (total 4 columns):
+ #   Column       Non-Null Count  Dtype 
+---  ------       --------------  ----- 
+ 0   customer_id  2161 non-null   int64 
+ 1   city         2161 non-null   object
+ 2   email        2062 non-null   object
+ 3   phone        2161 non-null   object
+dtypes: int64(1), object(3)
+memory usage: 67.7+ KB
+
+isna().sum():
+customer_id     0
+city            0
+email          99
+phone           0
+
+describe(include='all') (ilk 12 sütun):
+        customer_id      city            email        phone
+count   2161.000000      2161             2062         2161
+unique          NaN        11             2043         2140
+top             NaN  Lankaran  user877@mail.az  050-7677939
+freq            NaN       288                2            2
+mean    1071.414160       NaN              NaN          NaN
+std      617.442283       NaN              NaN          NaN
+min        1.000000       NaN              NaN          NaN
+25%      537.000000       NaN              NaN          NaN
+50%     1071.000000       NaN              NaN          NaN
+75%     1605.000000       NaN              NaN          NaN
+max     2140.000000       NaN              NaN          NaN
+
+--- orders: status.value_counts() ---
+status
+Completed    15511
+cancelled    15436
+new          15363
+completed    15197
+
+--- orders: məbləğin mətn olduğu üçün 5 fərqli nümunə ---
+['9.35', '19.28', '12.29', '66.91', '44.88']
+
+--- orders: tarixlərin son 4 simvolu (il) ---
+order_date
+2026    61379
+2027      128
+
+--- customers: city.value_counts() ---
+city
+Lankaran    288
+Lənkəran    255
+Sumgait     244
+Sumqayıt    231
+Gence       193
+GANJA       179
+BAKU        168
+Gəncə       165
+ Bakı       163
+Bakı        149
+baki        126
+
+--- customers: email boşluğu ---
+99
+
+--- customers: phone nümunələri ---
+['050-2549717', '(055) 1176568', '(055) 6553503', '050-3981057', '050-1590201']
+
+--- Təsadüfi 15 sifariş (head() aldadır) ---
+       order_id  customer_id  order_date     status  amount
+42114     41858         1941  20.01.2026  completed    9.35
+9373       9328         1440  11.11.2026        new   19.28
+61296     60932         2045  09.09.2026  Completed   12.29
+2954       2939         1435  13.10.2026  Completed   66.91
+25658     25519         1680  02.03.2026        new   44.88
+41775     41519         1261  01.06.2026  cancelled   66.08
+52892     52575         1136  08.03.2026        new   15.18
+60659     60298          458  22.03.2026  completed   25.16
+31358     31182          671  06.10.2026  Completed  115.89
+37159     36936         2103  20.03.2026        new  197.03
+3520       3502         1217  18.02.2026  cancelled   26.63
+22623     22503          688  12.05.2026        new   40.05
+7371       7337         1152  14.12.2026  completed   88.23
+28367     28213         1384  28.06.2026  cancelled   21.83
+49047     48753           15  16.01.2026  Completed   56.38
+
+--- Təsadüfi 8 müştəri ---
+      customer_id      city             email            phone
+1589         1575      baki  user1575@mail.az  +994 50 5392691
+389           388  Lənkəran   user388@mail.az      050-2079559
+65             66  Lənkəran    user66@mail.az  +994 50 8861931
+134           135  Sumqayıt   user135@mail.az    (055) 3634016
+713           708  Lankaran   user708@mail.az    (055) 9533432
+979           971     Gəncə   user971@mail.az    (055) 3738305
+1273         1262     Gəncə  user1262@mail.az    (055) 1263647
+1304         1293     Bakı   user1293@mail.az      050-4164005
+
+--- İlk baxışda 3 şübhəli məqam ---
+1) amount sütunu mətn tipindədir: 'N/A' dəyərləri var və mənfi məbləğlər mövcuddur.
+2) status sütununda eyni məna iki formada yazılıb: 'completed' / 'Completed'.
+3) city sütununda 4 şəhər üçün 11 fərqli yazılış (BAKU, baki, ' Bakı ', Gence, GANJA...).
+Əlavə: order_date sütununda 2027-ci il tarixləri, telefonlarda 3 fərqli format var.

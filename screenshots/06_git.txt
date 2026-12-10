@@ -1,0 +1,25 @@
+whoami: oruc-mehtiyev\admin
+date:   2026-12-10 15:01
+ID:     M2026201140
+cmds:   git log --oneline --decorate
+------------------------------------------------------------------------------
+$ git log --oneline --decorate
+c1ada20 (HEAD -> master) docs: hesabat, qerar jurnali, AI istifadesi ve README
+050d33b feat: run_all orkestratoru ve cleaning_log.csv
+2169e27 feat: Polars lazy pipeline, 3 olcme ve explain cixisi
+223d30f feat: seher-ay gəlir pivotu, median gun ve top ay/seher
+d04baac feat: validate ve indicator ile musteri-sifaris birlesdirmesi
+afbaca3 feat: sifaris temizleme boru xetti O1-O6
+cb0f18d feat: gelecek tarixlerin NaT edilmesi (O6)
+1762290 feat: x500 ekstremal mebleglarin isarelenmesi (O5)
+00185db feat: menfi mebleglarin refund kimi isarelenmesi (O4)
+1e9244d feat: N/A meblegli setirlerin silinmesi (O3)
+079f657 feat: status deyerlerinin unifikasiyasi (O2)
+2231ed0 feat: tam dublikat sifaris setirlerinin silinmesi (O1)
+857797e feat: musteri temizleme boru xetti C1-C4
+9ae6a60 feat: bos e-poctlarin isarelenmesi ve format yoxlamasi (C4)
+fd884a1 feat: telefon nomrelerinin +994 formatina salinmasi (C3)
+4f06e75 feat: seher adlarinin kanonik formaya getirilmesi (C2)
+8013ac3 feat: musteri dublikatlarinin silinmesi (C1)
+6ab1dbe feat: tanima profili - shape, info, isna, value_counts
+71b19e6 chore: layihe skeleti, ferdi data generatoru ve konfiqurasiya

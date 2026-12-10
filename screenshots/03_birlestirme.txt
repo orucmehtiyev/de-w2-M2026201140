@@ -1,0 +1,12 @@
+whoami: oruc-mehtiyev\admin
+date:   2026-12-10 15:00
+ID:     M2026201140
+cmds:   C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe -m w2.step4_merge
+------------------------------------------------------------------------------
+$ C:\Users\User\AppData\Local\Programs\Python\Python311\python.exe -m w2.step4_merge
+Birləşdirmə: 60956 sətir, itim müştəri: 899 (1.47%)
+merge_indicator
+both          60057
+left_only       899
+right_only        0
+→ C:\Users\User\Documents\Default Project\de-w2-M2026201140\data\merged.parquet
