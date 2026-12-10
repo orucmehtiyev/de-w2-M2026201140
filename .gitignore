@@ -1,0 +1,12 @@
+# Xam data repoya yüklənmir (tapşırıq tələbi)
+orders_*.csv
+customers_*.jsonl
+
+# Təmizlənmiş aralıq fayllar — generator + kod ilə bərpa olunur
+data/
+
+# Python
+__pycache__/
+*.pyc
+.venv/
+.ipynb_checkpoints/
