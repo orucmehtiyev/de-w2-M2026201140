@@ -1,0 +1,16 @@
+{
+  "start_order_rows": 61507,
+  "clean_order_rows": 60956,
+  "merged_rows": 60956,
+  "unmatched_orders": 899,
+  "revenue_orders": 29734,
+  "revenue_total": 1355619.68,
+  "median_days_first_second": 9.0,
+  "top_city": "Bakı",
+  "top_month": "2026-08",
+  "top_cell_revenue": 33919.09,
+  "top_month_total": 118427.42,
+  "top_month_name": "2026-06",
+  "top_city_total": 374466.47,
+  "top_city_name": "Bakı"
+}
