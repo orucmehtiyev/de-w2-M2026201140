@@ -62,7 +62,7 @@ screenshots/              # whoami + date + ID görünən PNG-lər
 - [x] `cleaning_log.csv`
 - [x] `REPORT.md`, `DECISIONS.md`, `AI_USAGE.md`
 - [x] `screenshots/` (whoami, date, ID hər şəkildə)
-- [x] ən azı 6 mənalı commit (faktiki: 20)
+- [x] ən azı 6 mənalı commit (faktiki: 20+)
 - [x] xam data repoda yoxdur (`.gitignore`)
 
 > Qeyd: PNG-lər `tools/capture.py` ilə real terminal çıxışından yaradılıb. Şifahi

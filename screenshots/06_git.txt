@@ -1,10 +1,13 @@
 whoami: oruc-mehtiyev\admin
-date:   2026-12-10 15:01
+date:   2026-12-10 15:02
 ID:     M2026201140
 cmds:   git log --oneline --decorate
 ------------------------------------------------------------------------------
 $ git log --oneline --decorate
-c1ada20 (HEAD -> master) docs: hesabat, qerar jurnali, AI istifadesi ve README
+f2736d0 (HEAD -> master) docs: median gun hesablamasinin metodunu deqiqlesdirdim
+1459205 chore: asililiqlar (requirements.txt)
+0c9541c chore: ekran goruntuleri (whoami, date, ID) ve capture aləti
+c1ada20 docs: hesabat, qerar jurnali, AI istifadesi ve README
 050d33b feat: run_all orkestratoru ve cleaning_log.csv
 2169e27 feat: Polars lazy pipeline, 3 olcme ve explain cixisi
 223d30f feat: seher-ay gəlir pivotu, median gun ve top ay/seher
