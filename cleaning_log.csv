@@ -1,0 +1,13 @@
+addım,əvvəl_sətir,sonra_sətir,təsir_edən_sətir,səbəb
+Müştəri: dublikat customer_id sətirlərinin silinməsi,2161,2140,21,1% ehtimalla eyni müştəri sətri iki dəfə yazılıb; hər customer_id bir sətir olmalıdır
+Müştəri: şəhər adlarının normallaşdırılması,2140,2140,1345,"eyni şəhərin 11 yazılışı (BAKU, baki, ' Bakı ', Gence, GANJA...) 4 kanonik ada gətirildi"
+Müştəri: telefon formatının vahidləşdirilməsi,2140,2140,2140,+994 50 / 050- / (055) formatları '+994XXXXXXXXX' formasına salındı
+Müştəri: boş e-poçtların işarələnməsi (sətir silinmir),2140,2140,97,"e-poçt 4% halda yoxdur; müştəri sifariş tarixçəsi üçün dəyərlidir, ona görə silinmir"
+Müştəri: e-poçt formatının regex ilə yoxlanması,2140,2140,0,boş olmayan bütün e-poçtlar 'ad@domen.xx' formatına uyğundur
+Sifariş: tam dublikat sətirlərin silinməsi,61507,61140,367,0.6% ehtimalla eyni sifariş iki dəfə yazılıb; order_id təkrarı gəliri şişirdir
+Sifariş: status dəyərlərinin unifikasiyası,61140,61140,15411,'Completed' və 'completed' eyni statusdur; kiçik hərfə salınmasa qruplamada 2 ayrı kateqoriya olur
+Sifariş: məbləği 'N/A' olan sətirlərin silinməsi,61140,60956,184,"məbləğ gəlir hesablamasının əsasıdır; orta ilə doldurma paylanmanı əyir, ona görə sətir çıxarılır"
+Sifariş: mənfi məbləğlərin refund kimi işarələnməsi,60956,60956,305,"mənfi məbləğ nasazlıq deyil, qaytarma əməliyyatıdır; silinsə qaytarma statistikası itər"
+Sifariş: ekstremal (×500) məbləğlərin işarələnməsi,60956,60956,121,"real paylanmanın maksimumu ~500 AZN-dir; 1000-dən böyük dəyərlər data daxiletmə xətasıdır, gəlirə daxil edilmir"
+Sifariş: tarixlərin tarix tipinə çevrilməsi və gələcək tarixlərin NaT edilməsi,60956,60956,127,"2027-ci il tarixləri datasetin 2026 arayış tarixindən (2026-12-31) sonradır; sətir silinmir, ay üzrə analizdən çıxır"
+"Sifariş ↔ müştəri birləşdirməsi (validate='many_to_one', indicator=True)",60956,60956,899,"sətir sayı dəyişmir; müştərisi tapılmayan sifarişlər işarələnir, şəhər gəlirində iştirak etmir"
