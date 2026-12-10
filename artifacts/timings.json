@@ -1,0 +1,36 @@
+{
+  "runs": 3,
+  "pandas_seconds": [
+    0.6549,
+    0.6391,
+    0.5978
+  ],
+  "polars_seconds": [
+    0.0274,
+    0.0254,
+    0.0244
+  ],
+  "pandas_mean_seconds": 0.6306,
+  "polars_mean_seconds": 0.0257,
+  "speedup_pandas_over_polars": 24.49,
+  "comparison": {
+    "columns": [
+      "2026-01",
+      "2026-02",
+      "2026-03",
+      "2026-04",
+      "2026-05",
+      "2026-06",
+      "2026-07",
+      "2026-08",
+      "2026-09",
+      "2026-10",
+      "2026-11",
+      "2026-12"
+    ],
+    "max_abs_diff": 1.4551915228366852e-11,
+    "equal": true,
+    "pandas_total": 1355619.68,
+    "polars_total": 1355619.68
+  }
+}
